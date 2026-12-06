@@ -100,13 +100,18 @@ export const websites = [
 ]
 
 // Zone 3 — Certifications
-// TODO: not on the resume — replace these placeholders with your certifications.
 export const certifications = [
   {
-    name: 'Certification Name',
-    issuer: 'Issuing Organization',
-    date: '2025',
-    url: '',
+    name: 'Claude Certified Architect - Professional',
+    issuer: 'Anthropic',
+    date: '',
+    url: 'https://www.credly.com/badges/1d6f3837-d2f6-4a12-b64c-6e923fe11c61/public_url',
+  },
+  {
+    name: 'Claude Certified Developer - Foundations',
+    issuer: 'Anthropic',
+    date: '',
+    url: 'https://www.credly.com/badges/5424923b-686f-4fbb-828b-943cd91f62cf/public_url',
   },
 ]
 
