@@ -92,10 +92,16 @@ export const projects = [
 // TODO: not on the resume — replace these placeholders with your live sites.
 export const websites = [
   {
-    name: 'my-first-site.com',
-    url: 'https://example.com',
-    description: 'What the site is and who uses it.',
-    tech: ['React', 'Vercel'],
+    name: 'Hero Karizma XMR Configurator',
+    url: 'https://www.heromotocorp.com/en-in/premia/karizma-xmr/configurator.html',
+    description: 'Live 3D bike configurator for the Hero MotoCorp Karizma XMR, letting buyers customise colours and accessories and preview the bike in real time.',
+    tech: ['Three.js', 'WebGL', 'Ustudio'],
+  },
+  {
+    name: 'Harley-Davidson X440 Configurator',
+    url: 'https://www.harley-davidsonx440.com/configurator.html',
+    description: 'Live 3D configurator for the Harley-Davidson X440, letting buyers explore colour options interactively.',
+    tech: ['Three.js', 'WebGL', 'Ustudio'],
   },
 ]
 
